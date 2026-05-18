@@ -1,0 +1,2181 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "naam": "Gail Baselier",
+      "email": "gail@opdnbuiten.nl",
+      "rol": "beheerder",
+      "password": "bd2ce137ac0609d8777602e81e92ea74:d8746eef6fc3725683cb4177fd2db6ec1c38de6cc9f4cd2032b7bef13359bcc7fbb459b64c6e48d251e690dc9981616bef681582ec5d21d6b91c570e4c92e2ee"
+    },
+    {
+      "id": 2,
+      "naam": "Emma de Vries",
+      "email": "emma@opdnbuiten.nl",
+      "rol": "medewerker",
+      "password": "242260fa10892dbef0f5e2661d9ccee5:5acf4e11069ac766ad9f5cee29331b03f1b5a47bd357dd38d0d951df13e7ef06932fc2e501a49c9345b6eada5586989fd1b8a15742980508c797f32750266c7f"
+    }
+  ],
+  "kinderen": [
+    {
+      "id": 0,
+      "naam": "Olivia Peters",
+      "groep": "Groep A",
+      "inschrijf": "2025-08-24T17:53:40.895Z",
+      "laatste": "2026-01-30T16:53:40.895Z",
+      "leidster": "Sophie Janssen",
+      "volgende": "2026-07-30T17:53:40.895Z",
+      "kleur": "#C7286A",
+      "observaties": [
+        {
+          "id": 1,
+          "datum": "2026-01-30T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "naam": "Ruben Janssen",
+      "groep": "Groep A",
+      "inschrijf": "2024-06-03T17:53:40.895Z",
+      "laatste": "2026-04-26T17:53:40.895Z",
+      "leidster": "Sophie Janssen",
+      "volgende": "2026-10-26T16:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": [
+        {
+          "id": 2,
+          "datum": "2026-04-26T17:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 4,
+          "datum": "2026-04-26T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 3,
+          "datum": "2026-01-27T16:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "naam": "Sander Smit",
+      "groep": "Groep A",
+      "inschrijf": "2023-11-16T16:53:40.895Z",
+      "laatste": "2026-05-12T17:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-11-12T16:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 5,
+          "datum": "2026-05-12T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "naam": "Niels Dekker",
+      "groep": "Groep A",
+      "inschrijf": "2024-08-02T17:53:40.895Z",
+      "laatste": "2026-05-06T17:53:40.895Z",
+      "leidster": "Lisa Bakker",
+      "volgende": "2026-11-06T16:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 7,
+          "datum": "2026-05-06T17:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 8,
+          "datum": "2026-05-02T17:53:40.895Z",
+          "leidster": "Fleur Bos",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 6,
+          "datum": "2025-11-26T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "naam": "Tom Meijer",
+      "groep": "Groep A",
+      "inschrijf": "2025-07-02T17:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2026-01-02T16:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": []
+    },
+    {
+      "id": 5,
+      "naam": "Julia van Dam",
+      "groep": "Groep A",
+      "inschrijf": "2023-07-05T17:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2024-01-05T16:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": []
+    },
+    {
+      "id": 6,
+      "naam": "Lars Mulder",
+      "groep": "Groep A",
+      "inschrijf": "2025-05-18T17:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2025-11-18T16:53:40.895Z",
+      "kleur": "#827263",
+      "observaties": []
+    },
+    {
+      "id": 7,
+      "naam": "Lucas Koster",
+      "groep": "Groep A",
+      "inschrijf": "2023-12-12T16:53:40.895Z",
+      "laatste": "2026-05-03T17:53:40.895Z",
+      "leidster": "Lisa Bakker",
+      "volgende": "2026-11-03T16:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": [
+        {
+          "id": 10,
+          "datum": "2026-05-03T17:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 9,
+          "datum": "2026-03-05T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 11,
+          "datum": "2026-02-23T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "naam": "Eva van Dam",
+      "groep": "Groep A",
+      "inschrijf": "2023-11-30T16:53:40.895Z",
+      "laatste": "2026-05-18T00:00:00.000Z",
+      "leidster": "Emma de Vries",
+      "volgende": "2026-11-17T23:00:00.000Z",
+      "kleur": "#C7286A",
+      "observaties": [
+        {
+          "id": 100002,
+          "datum": "2026-05-18T00:00:00.000Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Geweldige dag gehad",
+          "door": "Gail Baselier"
+        },
+        {
+          "id": 100001,
+          "datum": "2026-05-18T00:00:00.000Z",
+          "leidster": "Emma de Vries",
+          "notitie": "",
+          "door": "Gail Baselier"
+        },
+        {
+          "id": 15,
+          "datum": "2026-05-12T17:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 14,
+          "datum": "2026-03-27T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 13,
+          "datum": "2026-03-14T16:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 12,
+          "datum": "2026-02-10T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "naam": "David Smit",
+      "groep": "Groep A",
+      "inschrijf": "2025-03-02T16:53:40.895Z",
+      "laatste": "2026-04-10T17:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-10-10T16:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": [
+        {
+          "id": 17,
+          "datum": "2026-04-10T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 16,
+          "datum": "2025-10-28T16:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "naam": "Emma Bos",
+      "groep": "Groep A",
+      "inschrijf": "2025-03-24T16:53:40.895Z",
+      "laatste": "2026-03-06T16:53:40.895Z",
+      "leidster": "Lisa Bakker",
+      "volgende": "2026-09-06T17:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 19,
+          "datum": "2026-03-06T16:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 18,
+          "datum": "2025-12-26T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "naam": "Lotte Meijer",
+      "groep": "Groep A",
+      "inschrijf": "2023-08-11T17:53:40.895Z",
+      "laatste": "2026-03-14T16:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-09-14T17:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 21,
+          "datum": "2026-03-14T16:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 22,
+          "datum": "2026-01-20T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 20,
+          "datum": "2025-10-08T16:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "naam": "Sophie Vermeer",
+      "groep": "Groep A",
+      "inschrijf": "2026-02-25T16:53:40.895Z",
+      "laatste": "2026-04-24T17:53:40.895Z",
+      "leidster": "Anna van den Berg",
+      "volgende": "2026-10-24T16:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": [
+        {
+          "id": 24,
+          "datum": "2026-04-24T17:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 23,
+          "datum": "2026-03-16T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "naam": "Jesse de Boer",
+      "groep": "Groep A",
+      "inschrijf": "2024-03-11T16:53:40.895Z",
+      "laatste": "2025-10-27T16:53:40.895Z",
+      "leidster": "Julia Dekker",
+      "volgende": "2026-04-27T17:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": [
+        {
+          "id": 25,
+          "datum": "2025-10-27T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "naam": "Tim Hofman",
+      "groep": "Groep A",
+      "inschrijf": "2023-06-06T17:53:40.895Z",
+      "laatste": "2026-05-04T17:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-11-04T16:53:40.895Z",
+      "kleur": "#827263",
+      "observaties": [
+        {
+          "id": 26,
+          "datum": "2026-05-04T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 27,
+          "datum": "2026-04-18T17:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 29,
+          "datum": "2026-03-09T16:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 28,
+          "datum": "2026-01-25T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "naam": "Sophie Bakker",
+      "groep": "Groep A",
+      "inschrijf": "2025-11-20T16:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2026-05-20T17:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": []
+    },
+    {
+      "id": 16,
+      "naam": "Sara Peters",
+      "groep": "Groep A",
+      "inschrijf": "2025-01-15T16:53:40.895Z",
+      "laatste": "2026-04-14T17:53:40.895Z",
+      "leidster": "Iris Schouten",
+      "volgende": "2026-10-14T16:53:40.895Z",
+      "kleur": "#C7286A",
+      "observaties": [
+        {
+          "id": 31,
+          "datum": "2026-04-14T17:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 32,
+          "datum": "2026-03-12T16:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 30,
+          "datum": "2025-12-25T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "naam": "Sem Visser",
+      "groep": "Groep A",
+      "inschrijf": "2025-08-13T17:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2026-02-13T16:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": []
+    },
+    {
+      "id": 18,
+      "naam": "Fleur Schouten",
+      "groep": "Groep A",
+      "inschrijf": "2024-06-01T17:53:40.895Z",
+      "laatste": "2026-02-19T16:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-08-19T17:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 34,
+          "datum": "2026-02-19T16:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 33,
+          "datum": "2025-12-02T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "naam": "Sem Brouwer",
+      "groep": "Groep A",
+      "inschrijf": "2023-06-30T17:53:40.895Z",
+      "laatste": "2026-05-11T17:53:40.895Z",
+      "leidster": "Fleur Bos",
+      "volgende": "2026-11-11T16:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 37,
+          "datum": "2026-05-11T17:53:40.895Z",
+          "leidster": "Fleur Bos",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 35,
+          "datum": "2026-04-09T17:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 38,
+          "datum": "2026-04-01T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 36,
+          "datum": "2026-02-23T16:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "naam": "Lucas Janssen",
+      "groep": "Groep A",
+      "inschrijf": "2024-08-17T17:53:40.895Z",
+      "laatste": "2026-04-11T17:53:40.895Z",
+      "leidster": "Fleur Bos",
+      "volgende": "2026-10-11T16:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": [
+        {
+          "id": 39,
+          "datum": "2026-04-11T17:53:40.895Z",
+          "leidster": "Fleur Bos",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "naam": "Lucas Meijer",
+      "groep": "Groep A",
+      "inschrijf": "2024-01-02T16:53:40.895Z",
+      "laatste": "2026-03-25T16:53:40.895Z",
+      "leidster": "Fleur Bos",
+      "volgende": "2026-09-25T17:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": [
+        {
+          "id": 43,
+          "datum": "2026-03-25T16:53:40.895Z",
+          "leidster": "Fleur Bos",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 42,
+          "datum": "2026-01-31T16:53:40.895Z",
+          "leidster": "Fleur Bos",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 41,
+          "datum": "2026-01-26T16:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 40,
+          "datum": "2025-10-24T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "naam": "Sophie Meijer",
+      "groep": "Groep A",
+      "inschrijf": "2025-11-03T16:53:40.895Z",
+      "laatste": "2026-05-18T00:00:00.000Z",
+      "leidster": "Julia Dekker",
+      "volgende": "2026-11-17T23:00:00.000Z",
+      "kleur": "#827263",
+      "observaties": [
+        {
+          "id": 100000,
+          "datum": "2026-05-18T00:00:00.000Z",
+          "leidster": "Julia Dekker",
+          "notitie": "",
+          "door": "Gail Baselier"
+        },
+        {
+          "id": 44,
+          "datum": "2025-12-14T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "naam": "Olivia Brouwer",
+      "groep": "Groep A",
+      "inschrijf": "2023-06-09T17:53:40.895Z",
+      "laatste": "2026-04-18T17:53:40.895Z",
+      "leidster": "Sophie Janssen",
+      "volgende": "2026-10-18T16:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": [
+        {
+          "id": 45,
+          "datum": "2026-04-18T17:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 46,
+          "datum": "2026-04-17T17:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "naam": "Fenna de Boer",
+      "groep": "Groep A",
+      "inschrijf": "2025-08-14T17:53:40.895Z",
+      "laatste": "2026-05-06T17:53:40.895Z",
+      "leidster": "Iris Schouten",
+      "volgende": "2026-11-06T16:53:40.895Z",
+      "kleur": "#C7286A",
+      "observaties": [
+        {
+          "id": 47,
+          "datum": "2026-05-06T17:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 48,
+          "datum": "2026-04-11T17:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 50,
+          "datum": "2026-02-12T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 49,
+          "datum": "2026-02-10T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "naam": "Eva Bakker",
+      "groep": "Groep A",
+      "inschrijf": "2024-02-24T16:53:40.895Z",
+      "laatste": "2026-02-08T16:53:40.895Z",
+      "leidster": "Lisa Bakker",
+      "volgende": "2026-08-08T17:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": [
+        {
+          "id": 52,
+          "datum": "2026-02-08T16:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 51,
+          "datum": "2025-10-23T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "naam": "Oliver Dekker",
+      "groep": "Groep A",
+      "inschrijf": "2023-06-07T17:53:40.895Z",
+      "laatste": "2026-05-10T17:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-11-10T16:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 54,
+          "datum": "2026-05-10T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 53,
+          "datum": "2026-01-14T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "naam": "Finn Dekker",
+      "groep": "Groep A",
+      "inschrijf": "2023-09-25T16:53:40.895Z",
+      "laatste": "2026-03-01T16:53:40.895Z",
+      "leidster": "Roos Vermeer",
+      "volgende": "2026-09-01T17:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 56,
+          "datum": "2026-03-01T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 55,
+          "datum": "2025-10-07T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "naam": "Tess van Dijk",
+      "groep": "Groep A",
+      "inschrijf": "2026-01-13T16:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2026-07-13T17:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": []
+    },
+    {
+      "id": 29,
+      "naam": "Ruben Bos",
+      "groep": "Groep A",
+      "inschrijf": "2024-01-19T16:53:40.895Z",
+      "laatste": "2026-05-13T17:53:40.895Z",
+      "leidster": "Emma de Vries",
+      "volgende": "2026-11-13T16:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": [
+        {
+          "id": 59,
+          "datum": "2026-05-13T17:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 57,
+          "datum": "2026-04-17T17:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 60,
+          "datum": "2026-04-05T17:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 58,
+          "datum": "2026-03-17T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "naam": "Tom van Dijk",
+      "groep": "Groep A",
+      "inschrijf": "2023-09-30T16:53:40.895Z",
+      "laatste": "2026-04-10T17:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-10-10T16:53:40.895Z",
+      "kleur": "#827263",
+      "observaties": [
+        {
+          "id": 61,
+          "datum": "2026-04-10T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 63,
+          "datum": "2026-03-29T16:53:40.895Z",
+          "leidster": "Fleur Bos",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 62,
+          "datum": "2026-03-22T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "naam": "Sander de Boer",
+      "groep": "Groep A",
+      "inschrijf": "2025-02-25T16:53:40.895Z",
+      "laatste": "2026-03-25T16:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-09-25T17:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": [
+        {
+          "id": 64,
+          "datum": "2026-03-25T16:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 66,
+          "datum": "2026-02-22T16:53:40.895Z",
+          "leidster": "Fleur Bos",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 65,
+          "datum": "2026-01-20T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "naam": "Niels Smit",
+      "groep": "Groep A",
+      "inschrijf": "2023-12-07T16:53:40.895Z",
+      "laatste": "2026-04-12T17:53:40.895Z",
+      "leidster": "Sara Mulder",
+      "volgende": "2026-10-12T16:53:40.895Z",
+      "kleur": "#C7286A",
+      "observaties": [
+        {
+          "id": 68,
+          "datum": "2026-04-12T17:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 67,
+          "datum": "2025-10-16T16:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "naam": "Olivia van den Berg",
+      "groep": "Groep A",
+      "inschrijf": "2025-09-20T17:53:40.895Z",
+      "laatste": "2026-05-12T17:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-11-12T16:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": [
+        {
+          "id": 70,
+          "datum": "2026-05-12T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 69,
+          "datum": "2025-12-14T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "naam": "Daan Dekker",
+      "groep": "Groep A",
+      "inschrijf": "2023-05-26T17:53:40.895Z",
+      "laatste": "2026-04-09T17:53:40.895Z",
+      "leidster": "Anna van den Berg",
+      "volgende": "2026-10-09T16:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 72,
+          "datum": "2026-04-09T17:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 74,
+          "datum": "2026-04-03T16:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 71,
+          "datum": "2026-03-28T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 73,
+          "datum": "2026-02-12T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "naam": "Tim Janssen",
+      "groep": "Groep A",
+      "inschrijf": "2023-08-29T17:53:40.895Z",
+      "laatste": "2026-05-05T17:53:40.895Z",
+      "leidster": "Emma de Vries",
+      "volgende": "2026-11-05T16:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 78,
+          "datum": "2026-05-05T17:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 76,
+          "datum": "2026-04-25T17:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 75,
+          "datum": "2026-04-16T17:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 77,
+          "datum": "2026-01-18T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "naam": "Nina van den Berg",
+      "groep": "Groep A",
+      "inschrijf": "2024-05-29T17:53:40.895Z",
+      "laatste": "2026-05-04T17:53:40.895Z",
+      "leidster": "Anna van den Berg",
+      "volgende": "2026-11-04T16:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": [
+        {
+          "id": 79,
+          "datum": "2026-05-04T17:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "naam": "Lena Bakker",
+      "groep": "Groep A",
+      "inschrijf": "2024-09-01T17:53:40.895Z",
+      "laatste": "2026-05-03T17:53:40.895Z",
+      "leidster": "Iris Schouten",
+      "volgende": "2026-11-03T16:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": [
+        {
+          "id": 80,
+          "datum": "2026-05-03T17:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 81,
+          "datum": "2026-01-20T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "naam": "Sem Peters",
+      "groep": "Groep A",
+      "inschrijf": "2025-12-03T16:53:40.895Z",
+      "laatste": "2026-03-28T16:53:40.895Z",
+      "leidster": "Sara Mulder",
+      "volgende": "2026-09-28T16:53:40.895Z",
+      "kleur": "#827263",
+      "observaties": [
+        {
+          "id": 83,
+          "datum": "2026-03-28T16:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 84,
+          "datum": "2026-03-03T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 82,
+          "datum": "2026-01-24T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "naam": "Nina van Dam",
+      "groep": "Groep A",
+      "inschrijf": "2024-06-28T17:53:40.895Z",
+      "laatste": "2026-02-16T16:53:40.895Z",
+      "leidster": "Mia Visser",
+      "volgende": "2026-08-16T17:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": [
+        {
+          "id": 86,
+          "datum": "2026-02-16T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 85,
+          "datum": "2025-11-12T16:53:40.895Z",
+          "leidster": "Fleur Bos",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "naam": "Tom Dekker",
+      "groep": "Groep B",
+      "inschrijf": "2025-10-10T16:53:40.895Z",
+      "laatste": "2026-03-18T16:53:40.895Z",
+      "leidster": "Roos Vermeer",
+      "volgende": "2026-09-18T17:53:40.895Z",
+      "kleur": "#C7286A",
+      "observaties": [
+        {
+          "id": 88,
+          "datum": "2026-03-18T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 87,
+          "datum": "2026-03-03T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "naam": "Sem Bos",
+      "groep": "Groep B",
+      "inschrijf": "2025-02-23T16:53:40.895Z",
+      "laatste": "2026-03-25T16:53:40.895Z",
+      "leidster": "Sara Mulder",
+      "volgende": "2026-09-25T17:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": [
+        {
+          "id": 89,
+          "datum": "2026-03-25T16:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "naam": "Eva van Dam",
+      "groep": "Groep B",
+      "inschrijf": "2024-07-06T17:53:40.895Z",
+      "laatste": "2026-05-17T17:53:40.895Z",
+      "leidster": "Sara Mulder",
+      "volgende": "2026-11-17T16:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 92,
+          "datum": "2026-05-17T17:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 91,
+          "datum": "2026-04-18T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 90,
+          "datum": "2026-02-10T16:53:40.895Z",
+          "leidster": "Fleur Bos",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "naam": "Lucas Vermeer",
+      "groep": "Groep B",
+      "inschrijf": "2023-08-09T17:53:40.895Z",
+      "laatste": "2026-05-02T17:53:40.895Z",
+      "leidster": "Julia Dekker",
+      "volgende": "2026-11-02T16:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 94,
+          "datum": "2026-05-02T17:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 96,
+          "datum": "2026-05-02T17:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 95,
+          "datum": "2026-03-24T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 93,
+          "datum": "2026-03-22T16:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "naam": "Thijs Mulder",
+      "groep": "Groep B",
+      "inschrijf": "2023-10-04T16:53:40.895Z",
+      "laatste": "2026-04-17T17:53:40.895Z",
+      "leidster": "Iris Schouten",
+      "volgende": "2026-10-17T16:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": [
+        {
+          "id": 99,
+          "datum": "2026-04-17T17:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 98,
+          "datum": "2026-03-14T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 97,
+          "datum": "2025-10-16T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "naam": "Pieter Bakker",
+      "groep": "Groep B",
+      "inschrijf": "2024-06-02T17:53:40.895Z",
+      "laatste": "2026-03-13T16:53:40.895Z",
+      "leidster": "Lisa Bakker",
+      "volgende": "2026-09-13T17:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": [
+        {
+          "id": 101,
+          "datum": "2026-03-13T16:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 100,
+          "datum": "2025-11-03T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "naam": "Daan van Dam",
+      "groep": "Groep B",
+      "inschrijf": "2024-02-05T16:53:40.895Z",
+      "laatste": "2026-04-29T17:53:40.895Z",
+      "leidster": "Anna van den Berg",
+      "volgende": "2026-10-29T16:53:40.895Z",
+      "kleur": "#827263",
+      "observaties": [
+        {
+          "id": 104,
+          "datum": "2026-04-29T17:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 103,
+          "datum": "2026-04-16T17:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 102,
+          "datum": "2026-01-20T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "naam": "Tim Brouwer",
+      "groep": "Groep B",
+      "inschrijf": "2025-12-11T16:53:40.895Z",
+      "laatste": "2026-03-07T16:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-09-07T17:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": [
+        {
+          "id": 105,
+          "datum": "2026-03-07T16:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "naam": "Jesse van Dijk",
+      "groep": "Groep B",
+      "inschrijf": "2024-12-26T16:53:40.895Z",
+      "laatste": "2026-04-06T17:53:40.895Z",
+      "leidster": "Sara Mulder",
+      "volgende": "2026-10-06T16:53:40.895Z",
+      "kleur": "#C7286A",
+      "observaties": [
+        {
+          "id": 107,
+          "datum": "2026-04-06T17:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 106,
+          "datum": "2026-02-26T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 108,
+          "datum": "2026-01-31T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "naam": "Liam Smit",
+      "groep": "Groep B",
+      "inschrijf": "2024-02-23T16:53:40.895Z",
+      "laatste": "2026-04-02T16:53:40.895Z",
+      "leidster": "Anna van den Berg",
+      "volgende": "2026-10-02T16:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": [
+        {
+          "id": 109,
+          "datum": "2026-04-02T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 110,
+          "datum": "2026-03-29T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "naam": "Tim Mulder",
+      "groep": "Groep B",
+      "inschrijf": "2024-03-27T16:53:40.895Z",
+      "laatste": "2026-04-08T17:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-10-08T16:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 113,
+          "datum": "2026-04-08T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 112,
+          "datum": "2026-02-22T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 111,
+          "datum": "2025-11-04T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "naam": "Tom van Dijk",
+      "groep": "Groep B",
+      "inschrijf": "2025-10-25T16:53:40.895Z",
+      "laatste": "2026-04-22T17:53:40.895Z",
+      "leidster": "Sara Mulder",
+      "volgende": "2026-10-22T16:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 115,
+          "datum": "2026-04-22T17:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 116,
+          "datum": "2026-04-14T17:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 114,
+          "datum": "2026-03-13T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "naam": "Pieter Hofman",
+      "groep": "Groep B",
+      "inschrijf": "2024-03-30T16:53:40.895Z",
+      "laatste": "2026-04-08T17:53:40.895Z",
+      "leidster": "Anna van den Berg",
+      "volgende": "2026-10-08T16:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": [
+        {
+          "id": 117,
+          "datum": "2026-04-08T17:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 119,
+          "datum": "2026-01-27T16:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 118,
+          "datum": "2026-01-25T16:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "naam": "Hanna de Boer",
+      "groep": "Groep B",
+      "inschrijf": "2024-08-08T17:53:40.895Z",
+      "laatste": "2026-05-09T17:53:40.895Z",
+      "leidster": "Mia Visser",
+      "volgende": "2026-11-09T16:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": [
+        {
+          "id": 121,
+          "datum": "2026-05-09T17:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 122,
+          "datum": "2026-03-15T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 120,
+          "datum": "2026-02-13T16:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "naam": "Tess de Vries",
+      "groep": "Groep B",
+      "inschrijf": "2023-11-01T16:53:40.895Z",
+      "laatste": "2025-10-16T16:53:40.895Z",
+      "leidster": "Roos Vermeer",
+      "volgende": "2026-04-16T17:53:40.895Z",
+      "kleur": "#827263",
+      "observaties": [
+        {
+          "id": 123,
+          "datum": "2025-10-16T16:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "naam": "Max de Boer",
+      "groep": "Groep B",
+      "inschrijf": "2025-04-25T17:53:40.895Z",
+      "laatste": "2026-03-27T16:53:40.895Z",
+      "leidster": "Iris Schouten",
+      "volgende": "2026-09-27T16:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": [
+        {
+          "id": 124,
+          "datum": "2026-03-27T16:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 125,
+          "datum": "2026-02-19T16:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "naam": "Iris de Vries",
+      "groep": "Groep B",
+      "inschrijf": "2024-03-12T16:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2024-09-12T17:53:40.895Z",
+      "kleur": "#C7286A",
+      "observaties": []
+    },
+    {
+      "id": 57,
+      "naam": "Lars Schouten",
+      "groep": "Groep B",
+      "inschrijf": "2025-01-26T16:53:40.895Z",
+      "laatste": "2025-11-29T16:53:40.895Z",
+      "leidster": "Lisa Bakker",
+      "volgende": "2026-05-29T17:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": [
+        {
+          "id": 126,
+          "datum": "2025-11-29T16:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "naam": "Nora Koster",
+      "groep": "Groep B",
+      "inschrijf": "2025-11-12T16:53:40.895Z",
+      "laatste": "2026-05-07T17:53:40.895Z",
+      "leidster": "Lisa Bakker",
+      "volgende": "2026-11-07T16:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 130,
+          "datum": "2026-05-07T17:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 129,
+          "datum": "2026-04-29T17:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 128,
+          "datum": "2026-03-17T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 127,
+          "datum": "2025-12-12T16:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "naam": "Daan Leeuw",
+      "groep": "Groep B",
+      "inschrijf": "2026-03-14T16:53:40.895Z",
+      "laatste": "2026-05-13T17:53:40.895Z",
+      "leidster": "Noor Peters",
+      "volgende": "2026-11-13T16:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 134,
+          "datum": "2026-05-13T17:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 132,
+          "datum": "2026-05-05T17:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 133,
+          "datum": "2026-05-05T17:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 131,
+          "datum": "2026-03-16T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "naam": "Daan Peters",
+      "groep": "Groep B",
+      "inschrijf": "2025-11-19T16:53:40.895Z",
+      "laatste": "2026-05-13T17:53:40.895Z",
+      "leidster": "Julia Dekker",
+      "volgende": "2026-11-13T16:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": [
+        {
+          "id": 136,
+          "datum": "2026-05-13T17:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 138,
+          "datum": "2026-02-18T16:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 137,
+          "datum": "2026-02-17T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 135,
+          "datum": "2026-01-14T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "naam": "Lotte Bakker",
+      "groep": "Groep B",
+      "inschrijf": "2026-04-08T17:53:40.895Z",
+      "laatste": "2026-05-12T17:53:40.895Z",
+      "leidster": "Iris Schouten",
+      "volgende": "2026-11-12T16:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": [
+        {
+          "id": 140,
+          "datum": "2026-05-12T17:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 139,
+          "datum": "2026-04-24T17:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "naam": "Sara Visser",
+      "groep": "Groep B",
+      "inschrijf": "2026-01-28T16:53:40.895Z",
+      "laatste": "2026-02-07T16:53:40.895Z",
+      "leidster": "Laura Smit",
+      "volgende": "2026-08-07T17:53:40.895Z",
+      "kleur": "#827263",
+      "observaties": [
+        {
+          "id": 141,
+          "datum": "2026-02-07T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "naam": "Nina Schouten",
+      "groep": "Groep B",
+      "inschrijf": "2025-07-15T17:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2026-01-15T16:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": []
+    },
+    {
+      "id": 64,
+      "naam": "Bram Hofman",
+      "groep": "Groep B",
+      "inschrijf": "2026-01-10T16:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2026-07-10T17:53:40.895Z",
+      "kleur": "#C7286A",
+      "observaties": []
+    },
+    {
+      "id": 65,
+      "naam": "Daan van den Berg",
+      "groep": "Groep B",
+      "inschrijf": "2025-07-23T17:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2026-01-23T16:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": []
+    },
+    {
+      "id": 66,
+      "naam": "Mia Schouten",
+      "groep": "Groep B",
+      "inschrijf": "2024-08-26T17:53:40.895Z",
+      "laatste": "2026-02-11T16:53:40.895Z",
+      "leidster": "Sophie Janssen",
+      "volgende": "2026-08-11T17:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 143,
+          "datum": "2026-02-11T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 144,
+          "datum": "2026-01-25T16:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 142,
+          "datum": "2025-11-23T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "naam": "Tim Leeuw",
+      "groep": "Groep B",
+      "inschrijf": "2024-11-16T16:53:40.895Z",
+      "laatste": "2026-04-12T17:53:40.895Z",
+      "leidster": "Julia Dekker",
+      "volgende": "2026-10-12T16:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 146,
+          "datum": "2026-04-12T17:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 145,
+          "datum": "2026-04-01T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 147,
+          "datum": "2026-03-13T16:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "naam": "Pieter de Vries",
+      "groep": "Groep B",
+      "inschrijf": "2025-01-21T16:53:40.895Z",
+      "laatste": "2026-04-09T17:53:40.895Z",
+      "leidster": "Roos Vermeer",
+      "volgende": "2026-10-09T16:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": [
+        {
+          "id": 149,
+          "datum": "2026-04-09T17:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 148,
+          "datum": "2026-01-22T16:53:40.895Z",
+          "leidster": "Noor Peters",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "naam": "Nora Leeuw",
+      "groep": "Groep B",
+      "inschrijf": "2025-07-02T17:53:40.895Z",
+      "laatste": "2026-05-09T17:53:40.895Z",
+      "leidster": "Sara Mulder",
+      "volgende": "2026-11-09T16:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": [
+        {
+          "id": 151,
+          "datum": "2026-05-09T17:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 150,
+          "datum": "2025-10-03T16:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "naam": "Anna Janssen",
+      "groep": "Groep B",
+      "inschrijf": "2024-10-15T16:53:40.895Z",
+      "laatste": "2026-05-13T17:53:40.895Z",
+      "leidster": "Roos Vermeer",
+      "volgende": "2026-11-13T16:53:40.895Z",
+      "kleur": "#827263",
+      "observaties": [
+        {
+          "id": 153,
+          "datum": "2026-05-13T17:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 155,
+          "datum": "2026-03-24T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 152,
+          "datum": "2026-03-14T16:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Gaat goed!",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 154,
+          "datum": "2026-03-06T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "naam": "Nora Schouten",
+      "groep": "Groep B",
+      "inschrijf": "2024-03-07T16:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2024-09-07T17:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": []
+    },
+    {
+      "id": 72,
+      "naam": "Ruben van Dam",
+      "groep": "Groep B",
+      "inschrijf": "2025-01-17T16:53:40.895Z",
+      "laatste": "2026-04-18T17:53:40.895Z",
+      "leidster": "Mia Visser",
+      "volgende": "2026-10-18T16:53:40.895Z",
+      "kleur": "#C7286A",
+      "observaties": [
+        {
+          "id": 156,
+          "datum": "2026-04-18T17:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 157,
+          "datum": "2026-03-28T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 158,
+          "datum": "2026-03-14T16:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "naam": "Lars Leeuw",
+      "groep": "Groep B",
+      "inschrijf": "2023-11-05T16:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2024-05-05T17:53:40.895Z",
+      "kleur": "#9C5C84",
+      "observaties": []
+    },
+    {
+      "id": 74,
+      "naam": "Eva Meijer",
+      "groep": "Groep B",
+      "inschrijf": "2024-07-09T17:53:40.895Z",
+      "laatste": "2026-05-10T17:53:40.895Z",
+      "leidster": "Lisa Bakker",
+      "volgende": "2026-11-10T16:53:40.895Z",
+      "kleur": "#A8830F",
+      "observaties": [
+        {
+          "id": 160,
+          "datum": "2026-05-10T17:53:40.895Z",
+          "leidster": "Lisa Bakker",
+          "notitie": "Ontwikkeling op schema.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 159,
+          "datum": "2025-12-18T16:53:40.895Z",
+          "leidster": "Anna van den Berg",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "naam": "Lotte de Vries",
+      "groep": "Groep B",
+      "inschrijf": "2024-04-19T17:53:40.895Z",
+      "laatste": "2026-02-02T16:53:40.895Z",
+      "leidster": "Emma de Vries",
+      "volgende": "2026-08-02T17:53:40.895Z",
+      "kleur": "#76803C",
+      "observaties": [
+        {
+          "id": 162,
+          "datum": "2026-02-02T16:53:40.895Z",
+          "leidster": "Emma de Vries",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 161,
+          "datum": "2025-10-23T16:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "naam": "Lotte de Vries",
+      "groep": "Groep B",
+      "inschrijf": "2025-07-24T17:53:40.895Z",
+      "laatste": null,
+      "leidster": null,
+      "volgende": "2026-01-24T16:53:40.895Z",
+      "kleur": "#5E9171",
+      "observaties": []
+    },
+    {
+      "id": 77,
+      "naam": "Finn Meijer",
+      "groep": "Groep B",
+      "inschrijf": "2024-03-05T16:53:40.895Z",
+      "laatste": "2026-05-16T17:53:40.895Z",
+      "leidster": "Laura Smit",
+      "volgende": "2026-11-16T16:53:40.895Z",
+      "kleur": "#B0613A",
+      "observaties": [
+        {
+          "id": 163,
+          "datum": "2026-05-16T17:53:40.895Z",
+          "leidster": "Laura Smit",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 164,
+          "datum": "2026-04-07T17:53:40.895Z",
+          "leidster": "Julia Dekker",
+          "notitie": "Actief en vrolijk.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "naam": "Amber Peters",
+      "groep": "Groep B",
+      "inschrijf": "2023-11-02T16:53:40.895Z",
+      "laatste": "2026-04-30T17:53:40.895Z",
+      "leidster": "Roos Vermeer",
+      "volgende": "2026-10-31T16:53:40.895Z",
+      "kleur": "#827263",
+      "observaties": [
+        {
+          "id": 166,
+          "datum": "2026-04-30T17:53:40.895Z",
+          "leidster": "Roos Vermeer",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 165,
+          "datum": "2026-01-24T16:53:40.895Z",
+          "leidster": "Sophie Janssen",
+          "notitie": "Motorische ontwikkeling goed.",
+          "door": "Systeem (import)"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "naam": "Roos Smit",
+      "groep": "Groep B",
+      "inschrijf": "2025-06-09T17:53:40.895Z",
+      "laatste": "2026-03-05T16:53:40.895Z",
+      "leidster": "Iris Schouten",
+      "volgende": "2026-09-05T17:53:40.895Z",
+      "kleur": "#7C5876",
+      "observaties": [
+        {
+          "id": 167,
+          "datum": "2026-03-05T16:53:40.895Z",
+          "leidster": "Iris Schouten",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 168,
+          "datum": "2026-03-03T16:53:40.895Z",
+          "leidster": "Sara Mulder",
+          "notitie": "Zelfstandiger geworden.",
+          "door": "Systeem (import)"
+        },
+        {
+          "id": 169,
+          "datum": "2026-02-13T16:53:40.895Z",
+          "leidster": "Mia Visser",
+          "notitie": "Taalvaardigheid groeit.",
+          "door": "Systeem (import)"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "org_naam": "Op d'n Buiten",
+    "locatie": "Rietgoorsestraat 105, Roosendaal",
+    "cyclus": 6,
+    "notif_email": true,
+    "notif_4weken": true,
+    "notif_dagelijks": false,
+    "notif_afvink": true
+  },
+  "nextObsId": 100003
+}

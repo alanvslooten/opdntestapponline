@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Inloggen — Op d'n Buiten</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink: #322B3A;
+  --ink-soft: #6B6571;
+  --pink: #FF5B96;
+  --pink-deep: #A8195A;
+  --mint: #16A98F;
+  --lav: #6E6BE6;
+  --bg: #F0EEEA;
+  --blush: #FAE8E1;
+  --hairline: #E6E2DC;
+  --ease-out: cubic-bezier(0.16, 1, 0.30, 1);
+}
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  font-optical-sizing: auto;
+  letter-spacing: -0.006em;
+  background: var(--bg);
+  color: var(--ink);
+  min-height: 100vh; min-height: 100dvh;
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+.material-symbols-rounded { font-variation-settings: 'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24; vertical-align: middle; }
+
+/* Zachte, wazige achtergrondvlekken — rustige 'wellness'-sfeer */
+.blob { position: fixed; border-radius: 50%; filter: blur(80px); opacity: 0.55; z-index: 0; }
+.blob-1 { width: 460px; height: 460px; background: #FFDEEA; top: -160px; right: -120px; }
+.blob-2 { width: 380px; height: 380px; background: #E3E2FB; bottom: -150px; left: -120px; opacity: 0.6; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+
+.login-card {
+  position: relative; z-index: 1;
+  background: #fff;
+  border: 1.5px solid var(--hairline);
+  border-radius: 26px;
+  box-shadow: 0 18px 48px rgba(42,40,35,0.16);
+  width: 100%; max-width: 420px;
+  padding: 38px;
+  animation: rise 0.5s var(--ease-out);
+}
+
+.brand { display: flex; align-items: center; gap: 13px; margin-bottom: 26px; }
+.brand-mark {
+  width: 54px; height: 54px;
+  border-radius: 16px;
+  background: var(--pink);
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 7px 16px rgba(255,91,150,0.36);
+}
+.brand-mark .material-symbols-rounded { font-size: 28px; color: #fff; font-variation-settings: 'FILL' 1,'wght' 500,'GRAD' 0,'opsz' 24; }
+.brand-name { font-weight: 700; font-size: 19px; letter-spacing: -0.02em; }
+.brand-sub { font-size: 13px; color: var(--ink-soft); font-weight: 500; }
+
+h1 { font-weight: 700; font-size: 28px; line-height: 34px; letter-spacing: -0.025em; margin-bottom: 5px; }
+.intro { font-size: 14px; color: var(--ink-soft); margin-bottom: 26px; font-weight: 500; }
+
+.field { position: relative; margin-bottom: 18px; }
+.field input {
+  width: 100%; height: 56px;
+  padding: 16px 16px;
+  background: var(--bg);
+  border: 1.5px solid var(--hairline);
+  border-radius: 14px;
+  font-family: inherit; font-size: 16px; font-weight: 500;
+  color: var(--ink); outline: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+.field input:focus { border-color: var(--pink); background: #fff; }
+.field label {
+  position: absolute; top: -8px; left: 13px;
+  padding: 0 6px; background: #fff;
+  font-size: 11.5px; font-weight: 600;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.field input:focus + label { color: var(--pink-deep); }
+
+.btn-login {
+  width: 100%; height: 52px;
+  border: none; border-radius: 9999px;
+  background: var(--pink);
+  color: var(--ink);
+  font-family: inherit; font-size: 15.5px; font-weight: 700;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  box-shadow: 0 7px 18px rgba(255,91,150,0.36);
+  transition: transform 0.13s var(--ease-out), box-shadow 0.15s;
+}
+.btn-login:hover { transform: translateY(-2px); box-shadow: 0 11px 24px rgba(255,91,150,0.44); }
+.btn-login:active { transform: translateY(0) scale(0.99); }
+.btn-login:disabled { opacity: 0.6; cursor: default; transform: none; }
+
+.error-banner {
+  display: none; align-items: center; gap: 8px;
+  background: #FFE0EC; color: #7C0F40;
+  border-radius: 13px; padding: 12px 14px;
+  font-size: 13px; font-weight: 600; margin-bottom: 18px;
+}
+.error-banner.show { display: flex; }
+.error-banner .material-symbols-rounded { font-size: 18px; }
+
+.demo-box { margin-top: 24px; border-top: 1.5px solid var(--hairline); padding-top: 20px; }
+.demo-title {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.10em;
+  text-transform: uppercase; color: var(--ink-soft); margin-bottom: 12px;
+}
+.demo-account {
+  display: flex; align-items: center; gap: 12px;
+  width: 100%; text-align: left;
+  background: var(--bg);
+  border: 1.5px solid var(--hairline);
+  border-radius: 15px;
+  padding: 11px 13px; cursor: pointer;
+  font-family: inherit; margin-bottom: 9px;
+  transition: transform 0.13s var(--ease-out), border-color 0.15s;
+}
+.demo-account:hover { transform: translateX(3px); border-color: var(--pink); }
+.demo-avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 700; color: #fff; flex-shrink: 0;
+  box-shadow: 0 3px 8px rgba(42,40,35,0.18);
+}
+.demo-info { flex: 1; min-width: 0; }
+.demo-name { font-size: 14px; font-weight: 700; }
+.demo-meta { font-size: 12px; color: var(--ink-soft); font-weight: 500; }
+.demo-role {
+  font-size: 10.5px; font-weight: 700; letter-spacing: 0.04em;
+  padding: 4px 11px; border-radius: 9999px; flex-shrink: 0;
+}
+.role-admin { background: #E7E5DD; color: var(--ink); }
+.role-staff { background: #FFE0EC; color: var(--pink-deep); }
+.demo-hint { font-size: 11px; color: var(--ink-soft); margin-top: 4px; font-weight: 500; }
+
+@media (max-width: 480px) {
+  body { padding: 16px; }
+  .login-card { padding: 28px 22px; }
+  h1 { font-size: 25px; }
+}
+</style>
+</head>
+<body>
+
+<div class="blob blob-1" aria-hidden="true"></div>
+<div class="blob blob-2" aria-hidden="true"></div>
+
+<div class="login-card">
+  <div class="brand">
+    <div class="brand-mark"><span class="material-symbols-rounded">child_care</span></div>
+    <div>
+      <div class="brand-name">Op d'n Buiten</div>
+      <div class="brand-sub">Kinderopvang Roosendaal</div>
+    </div>
+  </div>
+
+  <h1>Welkom terug!</h1>
+  <p class="intro">Log in om naar het observatieoverzicht te gaan.</p>
+
+  <div class="error-banner" id="error-banner">
+    <span class="material-symbols-rounded">error</span>
+    <span id="error-text">Ongeldige inloggegevens</span>
+  </div>
+
+  <form id="login-form" autocomplete="on">
+    <div class="field">
+      <input type="email" id="email" required placeholder=" " autocomplete="username" inputmode="email">
+      <label for="email">E-mailadres</label>
+    </div>
+    <div class="field">
+      <input type="password" id="password" required placeholder=" " autocomplete="current-password">
+      <label for="password">Wachtwoord</label>
+    </div>
+    <button type="submit" class="btn-login" id="login-btn">
+      <span class="material-symbols-rounded">login</span>
+      Inloggen
+    </button>
+  </form>
+
+  <div class="demo-box">
+    <div class="demo-title">Demo-accounts — tik om in te vullen</div>
+    <button type="button" class="demo-account" onclick="fill('gail@opdnbuiten.nl','beheerder2026')">
+      <div class="demo-avatar" style="background:#2A2823">GB</div>
+      <div class="demo-info">
+        <div class="demo-name">Gail Baselier</div>
+        <div class="demo-meta">gail@opdnbuiten.nl</div>
+      </div>
+      <span class="demo-role role-admin">Beheerder</span>
+    </button>
+    <button type="button" class="demo-account" onclick="fill('emma@opdnbuiten.nl','medewerker2026')">
+      <div class="demo-avatar" style="background:#16A98F">EV</div>
+      <div class="demo-info">
+        <div class="demo-name">Emma de Vries</div>
+        <div class="demo-meta">emma@opdnbuiten.nl</div>
+      </div>
+      <span class="demo-role role-staff">Medewerker</span>
+    </button>
+    <div class="demo-hint">Wachtwoorden: beheerder2026 · medewerker2026</div>
+  </div>
+</div>
+
+<script>
+function fill(email, password) {
+  document.getElementById('email').value = email;
+  document.getElementById('password').value = password;
+}
+function showError(msg) {
+  document.getElementById('error-text').textContent = msg;
+  document.getElementById('error-banner').classList.add('show');
+}
+document.getElementById('login-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = document.getElementById('login-btn');
+  document.getElementById('error-banner').classList.remove('show');
+  btn.disabled = true;
+  try {
+    const res = await fetch('/api/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      credentials: 'same-origin',
+      body: JSON.stringify({
+        email: document.getElementById('email').value,
+        password: document.getElementById('password').value
+      })
+    });
+    if (res.ok) {
+      window.location.href = '/';
+    } else {
+      const data = await res.json().catch(() => ({}));
+      showError(data.error || 'Inloggen mislukt');
+      btn.disabled = false;
+    }
+  } catch (err) {
+    showError('Kan geen verbinding maken met de server');
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
